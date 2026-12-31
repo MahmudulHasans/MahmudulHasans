@@ -92,35 +92,6 @@ Bachelor of Science in Computer Science & Engineering (CSE)
 
 ---
 
-## 🚀 Featured Projects
-
-<!-- Add your best projects here -->
-
-| Project | Description | Tech Stack | Links |
-|---|---|---|---|
-| **Project Name** | Short project description | React · Tailwind CSS | [Live](LIVE_URL) · [Code](REPO_URL) |
-
----
-
-## 💼 Experience
-
-**Frontend Developer** · *Company Name* · Month Year – Present
-
-<!-- Update with your actual professional experience -->
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="170" />
-
-</div>
-
----
 
 ## 🤝 Let's Work Together
 
