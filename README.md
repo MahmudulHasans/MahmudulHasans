@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Mahmudul Hasan Sajeeb
@@ -22,11 +23,11 @@
 
 I'm a **Frontend Developer** who turns designs and ideas into clean, responsive and accessible web experiences.
 
-- 🎨 I build **mobile-first, responsive** interfaces
-- ⚛️ I work with **React, Next.js, TypeScript and Tailwind CSS**
-- 🔗 I connect UIs to **REST APIs** with smooth loading and error states
-- ⚡ I care about **performance, reusable components and clean code**
-- 🌍 Open to **full-time, freelance and remote** opportunities
+- 🎨 I build **mobile-first, responsive** interfaces.
+- ⚛️ I work with **React, Next.js, TypeScript and Tailwind CSS**.
+- 🔗 I connect UIs to **REST APIs** with smooth loading and error states.
+- ⚡ I care about **performance, reusable components and clean code**.
+- 🌍 Open to **full-time, freelance and remote** opportunities.
 
 ---
 
@@ -51,7 +52,7 @@ I'm a **Frontend Developer** who turns designs and ideas into clean, responsive 
 **Tools & Deployment**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181*****tyle=flat-square&logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
@@ -59,46 +60,65 @@ I'm a **Frontend Developer** who turns designs and ideas into clean, responsive 
 
 ---
 
+## 🎓 Education
+
+**American International University-Bangladesh (AIUB)**
+
+Bachelor of Science in Computer Science & Engineering (CSE)
+
+---
+
+## 📚 Academic Coursework
+
+- Data Structures and Algorithms
+- Object-Oriented Programming (OOP)
+- Computer Networks
+- Web Technologies
+- Machine Learning
+- Data Science
+- Advanced Database Management Systems
+- Data Mining and Data Warehousing
+- Software Requirements Engineering
+
+---
+
 ## 🎯 What I Offer
 
-- **Responsive websites** that work well on mobile, tablet and desktop
-- **React & Next.js applications** with reusable components
-- **Figma to code** conversion
-- **API integration** for dynamic interfaces
-- **UI bug fixing and performance optimization**
-
-<!--
-============ নিচের অংশ নিজের তথ্য দিয়ে পূরণ করে comment চিহ্ন সরিয়ে দিন ============
+- **Responsive Websites** that work well on mobile, tablet and desktop.
+- **React & Next.js Applications** with reusable components.
+- **Figma to Code** conversion.
+- **API Integration** for dynamic interfaces.
+- **UI Bug Fixing and Performance Optimization**.
 
 ---
 
 ## 🚀 Featured Projects
 
+<!-- Add your best projects here -->
+
 | Project | Description | Tech Stack | Links |
 |---|---|---|---|
-| **Project Name** | Short description | React · Tailwind CSS | [Live](LIVE_URL) · [Code](REPO_URL) |
+| **Project Name** | Short project description | React · Tailwind CSS | [Live](LIVE_URL) · [Code](REPO_URL) |
 
 ---
 
 ## 💼 Experience
 
-**Job Title** · *Company Name* · Month Year – Present
+**Frontend Developer** · *Company Name* · Month Year – Present
 
----
-
-## 🎓 Education
-
-- **Degree**: Institution Name
+<!-- Update with your actual professional experience -->
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
+
 <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="170" />
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="170" />
+
 </div>
--->
 
 ---
 
